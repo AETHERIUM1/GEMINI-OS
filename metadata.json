@@ -1,0 +1,5 @@
+{
+  "name": "Gemini OS - A Windows 11 Inspired Experience",
+  "description": "A web-based clone of the Windows 11 operating system, enhanced with a Gemini-powered AI Assistant, theme personalization, and a modern, fluid interface built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
